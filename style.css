@@ -102,3 +102,8 @@ nav .logo {
     margin: 0;
     height: 100%;
 }
+
+/* Info section */
+.info {
+    padding: 2rem var(--body-padding-side-sm);
+}
