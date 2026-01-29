@@ -17,7 +17,8 @@ body {
 }
 
 
-/* HEADER */
+
+/* ---- HEADER ---- */
 header {
     background-color: var(--primary-bg-color);
     padding: 12px var(--body-padding-side-sm);
@@ -42,7 +43,10 @@ nav .logo {
 }
 
 
-/* MAIN */
+
+/* ---- MAIN ---- */
+
+/* Hero section */
 .hero {
     padding: 2em var(--body-padding-side-sm) 0;
     background-color: var(--primary-bg-color);
