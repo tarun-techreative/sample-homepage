@@ -51,10 +51,10 @@ nav .logo {
 
 /* Hero section */
 .hero {
-    padding: 2em var(--body-padding-side-sm) 0;
+    padding: 2rem var(--body-padding-side-sm) 5rem;
     background-color: var(--primary-bg-color);
     display: flex;
-    gap: 24px;
+    gap: 1.5rem;
 }
 
 .hero > * {
@@ -62,7 +62,7 @@ nav .logo {
 }
 
 .hero .text {
-    padding: 2em 0;
+    padding: 2rem 0;
     /* display: flex;
     flex-direction: column;
     gap: 1em; */
