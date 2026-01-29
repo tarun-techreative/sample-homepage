@@ -4,7 +4,10 @@
 
 :root {
     --primary-bg-color: gold;
-    --primary-color: green;
+    --primary-fg-color: black;
+    --primary-surface-color: black;
+    --primary-surface-fg-color: white;
+
     --body-padding-side-sm: 15vw;
 }
 
@@ -31,7 +34,7 @@ nav {
 }
 
 nav a {
-    color: black;
+    color: var(--primary-fg-color);
     text-decoration: none;
     font-size: 1.25rem;
 }
@@ -74,13 +77,12 @@ nav .logo {
     margin-bottom: 1.4rem;
 }
 
-
 .hero button {
     /* align-self: flex-start; */
     padding: 0.75rem 1.75rem;
     border-radius: 0.5rem;
-    background-color: black;
-    color: white;
+    background-color: var(--primary-surface-color);
+    color: var(--primary-surface-fg-color);
     border: 0;
     font-size: 1rem;
 }
