@@ -3,9 +3,9 @@
 }
 
 :root {
-    --primary-bg-color: red;
+    --primary-bg-color: gold;
     --primary-color: green;
-    --body-padding-side-sm: 12vw;
+    --body-padding-side-sm: 15vw;
 }
 
 html {
@@ -16,6 +16,8 @@ body {
     font-family: 'Overpass', sans-serif;
 }
 
+
+/* HEADER */
 header {
     background-color: var(--primary-bg-color);
     padding: 12px var(--body-padding-side-sm);
@@ -28,12 +30,58 @@ nav {
 }
 
 nav a {
-    color: white;
+    color: black;
     text-decoration: none;
+    font-size: 1.25rem;
 }
 
 nav .logo {
-    font-size: 1.5rem;
+    font-size: 2rem;
     font-weight: 900;
     margin-right: auto;
+}
+
+
+/* MAIN */
+.hero {
+    padding: 2em var(--body-padding-side-sm) 0;
+    background-color: var(--primary-bg-color);
+    display: flex;
+    gap: 24px;
+}
+
+.hero > * {
+    flex: 1 1 50%;
+}
+
+.hero .text > * {
+    margin: 0;
+}
+
+.hero .text {
+    padding: 2em 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.hero h1 {
+    line-height: 2.25rem;
+}
+
+.hero .text button {
+    align-self: flex-start;
+}
+
+.hero img {
+    max-width: 100%;
+    /* width: 100%; */
+    height: 0;
+    min-height: 100%;
+    object-fit: cover;
+}
+
+.hero p {
+    margin: 0;
+    height: 100%;
 }
