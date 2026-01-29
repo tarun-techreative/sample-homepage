@@ -1,6 +1,6 @@
-* {
+/* * {
     outline: black 1px solid;
-}
+} */
 
 :root {
     --primary-bg-color: gold;
@@ -58,23 +58,31 @@ nav .logo {
     flex: 1 1 50%;
 }
 
-.hero .text > * {
-    margin: 0;
-}
-
 .hero .text {
     padding: 2em 0;
-    display: flex;
+    /* display: flex;
     flex-direction: column;
-    gap: 1em;
+    gap: 1em; */
 }
 
-.hero h1 {
+.hero .text h1 {
     line-height: 2.25rem;
+    margin-bottom: 0.5rem;
 }
 
-.hero .text button {
-    align-self: flex-start;
+.hero .text p {
+    margin-bottom: 1.4rem;
+}
+
+
+.hero button {
+    /* align-self: flex-start; */
+    padding: 0.75rem 1.75rem;
+    border-radius: 0.5rem;
+    background-color: black;
+    color: white;
+    border: 0;
+    font-size: 1rem;
 }
 
 .hero img {
@@ -85,7 +93,7 @@ nav .logo {
     object-fit: cover;
 }
 
-.hero p {
+.hero .image p {
     margin: 0;
     height: 100%;
 }
