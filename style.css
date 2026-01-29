@@ -69,8 +69,10 @@ nav .logo {
 }
 
 .hero .text h1 {
-    line-height: 2.25rem;
+    font-size: 2.5rem;
+    line-height: 2.5rem;
     margin-bottom: 0.5rem;
+    font-weight: 900;
 }
 
 .hero .text p {
