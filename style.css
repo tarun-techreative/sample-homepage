@@ -34,7 +34,7 @@ body {
 /* ---- HEADER ---- */
 header {
     background-color: var(--primary-bg-color);
-    padding: .75rem var(--body-padding-side-sm);
+    padding: 1.125rem var(--body-padding-side-sm);
 }
 
 nav {
