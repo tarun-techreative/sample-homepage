@@ -1,0 +1,19 @@
+/* TEAM */
+Design and coding: Tarun Nalluri
+Original layout: The Odin Project
+
+/* STOCK IMAGES */
+Angel Torres
+Website: https://flic.kr/p/9TEh4g
+
+Ricardo Rojas
+Website: https://www.pexels.com/photo/woman-playing-a-harp-4220478/
+
+Emrah Yazicioglu
+Website: https://www.pexels.com/photo/black-and-white-portrait-of-musician-playing-cello-15427433/
+
+Berna
+Website: https://www.pexels.com/photo/close-up-of-acoustic-guitar-strings-and-soundhole-34215028/
+
+Pixabay
+Website: https://www.pexels.com/photo/selective-focus-photography-of-upright-piano-164769/
