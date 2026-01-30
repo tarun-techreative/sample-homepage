@@ -128,10 +128,13 @@ nav .logo {
 }
 
 .gallery {
+    max-width: 55rem;
+    margin-left: auto;
+    margin-right: auto;
     display: flex;
     align-items: flex-start;
     justify-content: center;
-    gap: 2rem;
+    gap: 3rem;
 }
 
 .gallery figure {
@@ -185,4 +188,39 @@ blockquote cite {
     text-align: right;
     display: block;
     padding-right: 5vw;
+}
+
+/* Call-to-Action */
+.cta-outer {
+    padding: 4rem var(--body-padding-side-sm) 4rem;
+}
+
+.cta-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 4rem;
+    background-color: gold;
+    border-radius: 0.5rem;
+    max-width: 40rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-inner p {
+    margin: 0;
+}
+
+.cta-inner .text :first-child {
+    font-size: 1.2rem;
+    margin-bottom: 0rem;
+}
+
+.cta-inner button {
+    padding: 0.75rem 1.75rem;
+    border-radius: 0.5rem;
+    background-color: gold;
+    color: var(--off-black);
+    border: 0.125rem solid var(--off-black);
+    font-size: 1rem;
 }
