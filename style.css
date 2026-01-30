@@ -3,18 +3,27 @@
 } */
 
 :root {
-    --off-white: rgb(243, 242, 237);
-    --off-black: rgb(15, 0, 38);
+    --off-white: rgb(252, 251, 247);
+    --off-black: rgb(26, 0, 65);
+    --off-gray: rgb(197, 186, 220);
+    --light-gray: rgb(211, 211, 211);
 
-    --primary-bg-color: gold;
+    --orange: rgb(255, 145, 0);
+
+    --primary-bg-color: var(--orange);
     --primary-fg-color: var(--off-black);
     --primary-surface-color: var(--off-black);
     --primary-surface-fg-color: var(--off-white);
 
     --secondary-bg-color: var(--off-black);
     --secondary-fg-color: var(--off-white);
-    --secondary-surface-color: gold;
+    --secondary-surface-color: var(--orange);
     --secondary-surface-fg-color: var(--off-black);
+
+    --tertiary-bg-color: var(--off-white);
+    --tertiary-fg-color: var(--off-black);
+    --tertiary-surface-color: var(--orange);
+    --tertiary-surface-fg-color: var(--off-black);
 
     --body-padding-side-sm: 12vw;
     --section-padding-side: 2rem;
@@ -33,18 +42,21 @@ body {
 
 /* ---- HEADER ---- */
 header {
-    background-color: var(--primary-bg-color);
+    background-color: var(--secondary-bg-color);
     padding: 1.125rem var(--body-padding-side-sm);
 }
 
 nav {
+    max-width: 70rem;
+    margin-left: auto;
+    margin-right: auto;
     display: flex;
     align-items: center;
     gap: 1.75rem;
 }
 
 nav a {
-    color: var(--primary-fg-color);
+    color: var(--secondary-fg-color);
     text-decoration: none;
     font-size: 1rem;
     text-align: center;
@@ -62,11 +74,17 @@ nav .logo {
 /* ---- MAIN ---- */
 
 /* Hero section */
+#hero {
+    padding: 5rem var(--body-padding-side-sm) 8rem;
+    background-color: var(--secondary-bg-color);
+}
+
 .hero {
-    padding: 2rem var(--body-padding-side-sm) 5rem;
-    background-color: var(--primary-bg-color);
     display: flex;
-    gap: 1.5rem;
+    gap: 3rem;
+    max-width: 70rem;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .hero > * {
@@ -74,10 +92,7 @@ nav .logo {
 }
 
 .hero .text {
-    padding: 2rem 0;
-    /* display: flex;
-    flex-direction: column;
-    gap: 1em; */
+    padding: 1rem 0;
 }
 
 .hero .text h1 {
@@ -92,22 +107,27 @@ nav .logo {
     margin-bottom: 1.4rem;
 }
 
+.hero .text h1,
+.hero .text p {
+    color: var(--off-white);
+}
+
 .hero button {
     /* align-self: flex-start; */
     padding: 0.75rem 1.75rem;
     border-radius: 0.5rem;
-    background-color: var(--primary-surface-color);
-    color: var(--primary-surface-fg-color);
+    background-color: var(--secondary-surface-color);
+    color: var(--secondary-surface-fg-color);
     border: 0;
     font-size: 1rem;
 }
 
 .hero img {
     max-width: 100%;
-    /* width: 100%; */
     height: 0;
     min-height: 100%;
     object-fit: cover;
+    border-radius: 0.5rem;
 }
 
 .hero .image p {
@@ -118,13 +138,16 @@ nav .logo {
 /* Info section */
 .info {
     padding: 2rem var(--body-padding-side-sm) 5rem;
-    background-color: var(--secondary-bg-color);
-    color: var(--secondary-fg-color);
+    background-color: var(--tertiary-bg-color);
+    color: var(--tertiary-fg-color);
 }
 
 .info h2 {
     text-align: center;
     font-weight: 900;
+    font-size: 2rem;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
 }
 
 .gallery {
@@ -153,7 +176,7 @@ nav .logo {
     height: 100%;
     object-fit: cover;
     border-radius: 1rem;
-    border: 0.2rem solid var(--secondary-surface-color);
+    border: 0.2rem solid var(--orange);
 }
 
 .gallery figcaption {
@@ -163,7 +186,8 @@ nav .logo {
 /* Blockquote section */
 .quote {
     padding: 4rem var(--body-padding-side-sm) 4rem;
-    background-color: var(--off-white);
+    background-color: var(--light-gray);
+    color: var(--off-black);
 }
 
 blockquote {
@@ -176,7 +200,7 @@ blockquote {
 blockquote p {
     font-style: italic;
     font-size: 1.5rem;
-    font-weight: 200;
+    font-weight: 300;
     text-align: left;
     margin: 0.5rem;
 }
@@ -193,6 +217,7 @@ blockquote cite {
 /* Call-to-Action */
 .cta-outer {
     padding: 4rem var(--body-padding-side-sm) 4rem;
+    background-color: var(--tertiary-bg-color);
 }
 
 .cta-inner {
@@ -200,7 +225,7 @@ blockquote cite {
     justify-content: space-between;
     align-items: center;
     padding: 2rem 4rem;
-    background-color: gold;
+    background-color: var(--primary-bg-color);
     border-radius: 0.5rem;
     max-width: 40rem;
     margin-left: auto;
@@ -219,8 +244,16 @@ blockquote cite {
 .cta-inner button {
     padding: 0.75rem 1.75rem;
     border-radius: 0.5rem;
-    background-color: gold;
-    color: var(--off-black);
-    border: 0.125rem solid var(--off-black);
+    background-color: var(--primary-bg-color);
+    color: var(--primary-fg-color);
+    border: 0.125rem solid var(--primary-fg-color);
     font-size: 1rem;
+}
+
+/* ---- FOOTER ---- */
+footer {
+    background-color: var(--secondary-bg-color);
+    color: var(--secondary-fg-color);
+    padding: 1.125rem var(--body-padding-side-sm);
+    text-align: center;
 }
