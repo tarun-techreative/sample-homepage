@@ -8,7 +8,8 @@
     --primary-surface-color: black;
     --primary-surface-fg-color: white;
 
-    --body-padding-side-sm: 15vw;
+    --body-padding-side-sm: 12vw;
+    --section-padding-side: 2rem;
 }
 
 html {
@@ -24,23 +25,25 @@ body {
 /* ---- HEADER ---- */
 header {
     background-color: var(--primary-bg-color);
-    padding: 12px var(--body-padding-side-sm);
+    padding: .75rem var(--body-padding-side-sm);
 }
 
 nav {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 1.75rem;
 }
 
 nav a {
     color: var(--primary-fg-color);
     text-decoration: none;
-    font-size: 1.25rem;
+    font-size: 1rem;
+    text-align: center;
+    white-space: nowrap;
 }
 
 nav .logo {
-    font-size: 2rem;
+    font-size: 1.5rem;
     font-weight: 900;
     margin-right: auto;
 }
@@ -70,7 +73,7 @@ nav .logo {
 
 .hero .text h1 {
     font-size: 2.5rem;
-    line-height: 2.5rem;
+    line-height: 2.75rem;
     margin-top: 0;
     margin-bottom: 0.5rem;
     font-weight: 900;
@@ -105,5 +108,40 @@ nav .logo {
 
 /* Info section */
 .info {
-    padding: 2rem var(--body-padding-side-sm);
+    padding: 2rem var(--body-padding-side-sm) 5rem;
+}
+
+.info h2 {
+    text-align: center;
+    font-weight: 900;
+}
+
+.gallery {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.gallery figure {
+    margin: 0;
+}
+
+.gallery .image {
+    width: 100%;
+    aspect-ratio: 1/1;
+    margin-bottom: 0.5rem;
+}
+
+.gallery img {
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+    border: 0.2rem solid black;
+}
+
+.gallery figcaption {
+    text-align: center;
 }
