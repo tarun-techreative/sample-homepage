@@ -8,6 +8,11 @@
     --primary-surface-color: black;
     --primary-surface-fg-color: white;
 
+    --secondary-bg-color: black;
+    --secondary-fg-color: white;
+    --secondary-surface-color: gold;
+    --secondary-surface-fg-color: black;
+
     --body-padding-side-sm: 12vw;
     --section-padding-side: 2rem;
 }
@@ -110,6 +115,8 @@ nav .logo {
 /* Info section */
 .info {
     padding: 2rem var(--body-padding-side-sm) 5rem;
+    background-color: var(--secondary-bg-color);
+    color: var(--secondary-fg-color);
 }
 
 .info h2 {
@@ -140,7 +147,7 @@ nav .logo {
     height: 100%;
     object-fit: cover;
     border-radius: 1rem;
-    border: 0.2rem solid black;
+    border: 0.2rem solid var(--secondary-surface-color);
 }
 
 .gallery figcaption {
