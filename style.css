@@ -3,15 +3,18 @@
 } */
 
 :root {
-    --primary-bg-color: gold;
-    --primary-fg-color: black;
-    --primary-surface-color: black;
-    --primary-surface-fg-color: white;
+    --off-white: rgb(243, 242, 237);
+    --off-black: rgb(15, 0, 38);
 
-    --secondary-bg-color: black;
-    --secondary-fg-color: white;
+    --primary-bg-color: gold;
+    --primary-fg-color: var(--off-black);
+    --primary-surface-color: var(--off-black);
+    --primary-surface-fg-color: var(--off-white);
+
+    --secondary-bg-color: var(--off-black);
+    --secondary-fg-color: var(--off-white);
     --secondary-surface-color: gold;
-    --secondary-surface-fg-color: black;
+    --secondary-surface-fg-color: var(--off-black);
 
     --body-padding-side-sm: 12vw;
     --section-padding-side: 2rem;
@@ -155,9 +158,16 @@ nav .logo {
 }
 
 /* Blockquote section */
+.quote {
+    padding: 4rem var(--body-padding-side-sm) 4rem;
+    background-color: var(--off-white);
+}
+
 blockquote {
     margin: 0;
-    padding: 2rem var(--body-padding-side-sm) 4rem;
+    max-width: 50rem;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 blockquote p {
@@ -165,6 +175,7 @@ blockquote p {
     font-size: 1.5rem;
     font-weight: 200;
     text-align: left;
+    margin: 0.5rem;
 }
 
 blockquote cite {
@@ -173,5 +184,5 @@ blockquote cite {
     font-weight: bold;
     text-align: right;
     display: block;
-    padding-right: 2rem;
+    padding-right: 5vw;
 }
